@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler", 
+    "lib": ["ESNext"],
+    "types": ["jest", "node"],
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "rootDir": "./",
+    "allowImportingTsExtensions": false,
+    "verbatimModuleSyntax": false
+  },
+  "exclude": ["node_modules"]
+}
